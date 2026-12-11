@@ -20,22 +20,22 @@ File
 
 Description
 
-1. Main_NARXNN.m
+I. Main_NARXNN.m
 
 Main MATLAB implementation of the NARX neural network, including data preprocessing, network configuration, training, prediction, and performance evaluation.
 
-2. data_cluster_W_c_0_10.txt
+II. data_cluster_W_c_0_10.txt
 
 Numerical dataset used as input to the NARX-NN implementation.
 
-3. Error_Distribution.m
+III. Error_Distribution.m
 
 Analysis and visualization of training and testing prediction-error distributions.
 
-3. Regression.m
+IV. Regression.m
 
 Regression analysis comparing network outputs with target values.
 
-regression_density_plot.m
+V. Regression_density_plot.m
 
 Generation of the regression-density visualization.
