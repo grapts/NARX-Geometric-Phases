@@ -16,9 +16,7 @@ The repository includes the main neural-network implementation, numerical datase
 
 2. Repository contents
 
-File
-
-Description
+File/ Description
 
 I. Main_NARXNN.m
 
